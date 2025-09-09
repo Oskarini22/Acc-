@@ -1,2 +1,1 @@
-# Acc-
-ACC
+Education purpose only
